@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="calendar-container">
+        <div class="calendar-header">
+            <h2 id="currentMonth">March 2023</h2>
+            <div class="header-controls">
+                <button class="today-btn" onclick="goToToday()">Today</button>
+                <button class="nav-btn" onclick="previousPeriod()">&#8249;</button>
+                <button class="nav-btn" onclick="nextPeriod()">&#8250;</button>
+                <button class="view-toggle" onclick="toggleView()">Weekly View</button>
+            </div>
+        </div>
+        <div id="calendarContent"></div>
+    </div>
+
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <h3>Add Event</h3>
+            <div class="form-group">
+                <label for="eventName">Event Name:</label>
+                <input type="text" id="eventName" placeholder="Enter event name">
+            </div>
+            <div class="modal-buttons">
+                <button class="btn-primary" onclick="saveEvent()">Add Event</button>
+                <button class="btn-secondary" onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
